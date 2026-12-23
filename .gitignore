@@ -13,3 +13,9 @@
 *.p12
 dist/
 .git.corrupt.*
+
+# >>> BlueprintX Pre-Push Guard (managed) >>>
+*.apk
+*.aab
+/dist/
+# <<< BlueprintX Pre-Push Guard (managed) <<<
